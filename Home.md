@@ -1,1 +1,1 @@
-Welcome to the cursed-ravine-ef wiki!
+[Cursed Ravine [EF] 1.7](https://github.com/AlesMenzel/cursed-ravine-ef/wiki/Cursed-Ravine-%5BEF%5D-1.7)
