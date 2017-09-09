@@ -2,7 +2,9 @@
 [Hangouts](https://hangouts.google.com/group/RAETPJYR0dEBYIx42)
 
 [Android app](https://play.google.com/store/apps/details?id=com.google.android.talk)
+
 [Web app](https://hangouts.google.com)
+
 [Chrome app](https://chrome.google.com/webstore/detail/google-hangouts/nckgahadagoaajjgafhacjanaoiihapd?utm_source=chrome-ntp-icon)
 
 # Versions of the map
