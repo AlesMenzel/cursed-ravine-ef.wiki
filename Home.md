@@ -1,4 +1,4 @@
-![](http://images.sftcdn.net/images/t_optimized,f_auto/p/372714ce-96db-11e6-a81f-00163ed833e7/602143847/hangouts-logo.png)
+![](https://github.com/AlesMenzel/cursed-ravine-ef/blob/master/Attachements/Hangouts%20icon.png)
 [Hangouts](https://hangouts.google.com/group/RAETPJYR0dEBYIx42)
 
 # Versions of the map
