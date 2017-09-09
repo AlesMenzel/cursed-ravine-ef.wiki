@@ -1,7 +1,8 @@
 Cursed Ravine [EF] 2.02
-* Updated PDF with link here.
-* Fixed chool script.
-* Fixed trading perfonmance.
-* Change defeat conditions. Destroy all Castles and Store Houses. After that you get militias. If you lost of them you are defeated.
+* Position 6 - Fixed gold mine.
+* Position 5 - Fixed stone to be mineable at all.
+* Terrain - Fixed snow.
+* Position 1 - 8 - Fixed fish.
+* Position 8 - Fixed down entrance.
 
 ![]()
