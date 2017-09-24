@@ -10,4 +10,4 @@ Cursed Ravine [EF] 2.04
 * Terrain - Updated mountains around the map to be more realistic.
 * Terrain - Added block up and down before one entrance.
 
-![](https://github.com/AlesMenzel/cursed-ravine-ef/blob/master/Maps/Cursed%20Ravine%20%5BEF%5D%202.42.jpg)
+![](https://github.com/AlesMenzel/cursed-ravine-ef/blob/master/Maps/Cursed%20Ravine%20%5BEF%5D%202.04.jpg)
