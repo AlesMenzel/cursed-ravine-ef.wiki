@@ -5,6 +5,8 @@
 
 # Versions of the map
 
+[Cursed Ravine [EF] 2.03](https://github.com/AlesMenzel/cursed-ravine-ef/wiki/Cursed-Ravine-%5BEF%5D-2.04)
+
 [Cursed Ravine [EF] 2.03](https://github.com/AlesMenzel/cursed-ravine-ef/wiki/Cursed-Ravine-%5BEF%5D-2.03)
 
 [Cursed Ravine [EF] 2.02](https://github.com/AlesMenzel/cursed-ravine-ef/wiki/Cursed-Ravine-%5BEF%5D-2.02)
